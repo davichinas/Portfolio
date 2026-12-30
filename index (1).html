@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Brisa Serena | Psicologia (site demonstrativo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#f7f1e7;--tinta:#2f3a32;--verde:#4f6b55;--barro:#b4643f;--claro:#fffaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--tinta);font:1.05rem/1.65 Karla,sans-serif}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:1.5rem}
+a{color:inherit;text-decoration:none}
+.aviso{background:var(--tinta);color:var(--claro);text-align:center;padding:.4rem 1rem;font-size:.85rem}
+header{position:sticky;top:0;z-index:5;background:#f7f1e7ee;display:flex;justify-content:space-between;align-items:center;padding:1rem 6%}
+nav{display:flex;gap:1.8rem}
+#menu{display:none;background:none;border:1px solid var(--verde);border-radius:8px;padding:.4rem .8rem;font:inherit;color:inherit}
+section{padding:5rem 6%;max-width:74rem;margin:auto;scroll-margin-top:3rem}
+.duas{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center}
+.arco{aspect-ratio:4/5;max-width:22rem;width:100%;margin:auto;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,#cbd8c4,#e8c9ad);display:grid;place-items:end center;padding:2rem;text-align:center;font:500 1.5rem Fraunces,serif}
+.btn{display:inline-block;background:var(--verde);color:var(--claro);border:0;border-radius:99px;padding:.8rem 1.6rem;font:700 1rem Karla,sans-serif;cursor:pointer;transition:transform .2s;margin-top:1.5rem}
+.btn:hover{transform:translateY(-3px)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.card{background:var(--claro);border-radius:22px;padding:1.6rem;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px #2f3a321f}
+.card b{display:block;color:var(--barro);font:500 1.8rem Fraunces,serif}
+details{background:var(--claro);border-radius:14px;padding:1rem 1.3rem;margin-bottom:.7rem}
+summary{cursor:pointer;font-weight:700}
+form{display:grid;gap:.8rem}
+input,select,textarea{font:inherit;color:inherit;background:var(--claro);border:1px solid #4f6b5566;border-radius:12px;padding:.8rem;width:100%}
+label{font-weight:700}
+.zap{position:fixed;right:1rem;bottom:1rem;z-index:6;background:#1f7a45;color:#fff;border-radius:99px;padding:.8rem 1.2rem;font-weight:700;box-shadow:0 8px 20px #0004}
+footer{background:var(--verde);color:var(--claro);text-align:center;padding:3rem 6% 5rem}
+@media(max-width:760px){.duas{grid-template-columns:1fr}#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--fundo);flex-direction:column;padding:1rem 6%}nav.aberto{display:flex}}
+</style>
+</head>
+<body>
+<p class="aviso">Site demonstrativo de portfólio. A clínica é fictícia e não realiza atendimentos.</p>
+<header>
+  <a href="#inicio"><h3>Brisa Serena</h3></a>
+  <button id="menu" aria-expanded="false">Menu</button>
+  <nav><a href="#sobre">Sobre</a><a href="#areas">Atendimentos</a><a href="#etapas">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+<section id="inicio" class="duas">
+  <div>
+    <h1>Um lugar tranquilo para cuidar do que pesa.</h1>
+    <p>Psicoterapia para adultos, presencial e online, com escuta atenta e respeito ao seu tempo.</p>
+    <a class="btn zapear" href="#" data-msg="Olá! Quero agendar uma primeira conversa.">Agendar pelo WhatsApp</a>
+  </div>
+  <div class="arco">Respire.<br>Você pode ir com calma.</div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre a clínica</h2>
+  <p>A Brisa Serena oferece um espaço de acolhimento baseado na Terapia Cognitivo-Comportamental. Juntos, observamos a ligação entre pensamentos, emoções e atitudes para construir formas mais leves de lidar com a rotina.</p>
+</section>
+
+<section id="areas">
+  <h2>Em que podemos ajudar</h2>
+  <div class="grade">
+    <article class="card"><h3>Ansiedade</h3><p>Para quando a cabeça não desacelera e a preocupação toma conta do dia.</p></article>
+    <article class="card"><h3>Autoestima</h3><p>Para rever a autocrítica, as comparações e a sensação de nunca bastar.</p></article>
+    <article class="card"><h3>Relacionamentos</h3><p>Para aprender a colocar limites e se comunicar com mais clareza.</p></article>
+    <article class="card"><h3>Estresse e rotina</h3><p>Para organizar prioridades e reduzir a sobrecarga.</p></article>
+  </div>
+</section>
+
+<section id="etapas">
+  <h2>Como funciona</h2>
+  <div class="grade">
+    <article class="card"><b>1</b><h3>Primeiro contato</h3><p>Você envia uma mensagem e combinamos o melhor horário.</p></article>
+    <article class="card"><b>2</b><h3>Primeira conversa</h3><p>Entendemos o que trouxe você e tiramos suas dúvidas.</p></article>
+    <article class="card"><b>3</b><h3>Acompanhamento</h3><p>Sessões de cerca de 50 minutos, em geral semanais.</p></article>
+  </div>
+</section>
+
+<section id="duvidas">
+  <h2>Dúvidas comuns</h2>
+  <details><summary>O atendimento online funciona como?</summary><p>Por videochamada, no horário combinado. Basta ter internet e um local reservado.</p></details>
+  <details><summary>Preciso ter um diagnóstico?</summary><p>Não. Você pode procurar terapia para se conhecer melhor ou atravessar uma fase difícil.</p></details>
+  <details><summary>O que é conversado fica em sigilo?</summary><p>Sim. O sigilo é um dever ético, com exceções previstas em situações específicas, explicadas na primeira sessão.</p></details>
+  <details><summary>Qual é o valor da sessão?</summary><p>Os valores e as formas de pagamento são informados no primeiro contato.</p></details>
+</section>
+
+<section id="contato" class="duas">
+  <div>
+    <h2>Vamos conversar?</h2>
+    <p>Preencha os campos e a mensagem abre pronta no WhatsApp.</p>
+    <p>E-mail: <a href="mailto:contato@example.com">contato@example.com</a></p>
+    <p>Atendimento: segunda a sexta, das 8h às 19h.</p>
+    <p>Em uma emergência emocional, ligue 188 (CVV) ou 192 (SAMU).</p>
+  </div>
+  <form id="form">
+    <label for="nome">Seu nome</label><input id="nome" required autocomplete="name">
+    <label for="tipo">Modalidade</label><select id="tipo"><option>Online</option><option>Presencial</option></select>
+    <label for="texto">Mensagem (opcional)</label><textarea id="texto" rows="4"></textarea>
+    <button class="btn">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+</main>
+<footer><h3>Clínica Brisa Serena</h3><p>Projeto demonstrativo desenvolvido por Davi Schneider.</p></footer>
+<a class="zap zapear" href="#" data-msg="Olá! Vim pelo site e gostaria de mais informações.">WhatsApp</a>
+
+<script>
+// Coloque o número com 55 + DDD, só dígitos. Vazio: o WhatsApp pede para escolher o contato.
+const NUMERO = "";
+const link = msg => `https://wa.me/${NUMERO}?text=${encodeURIComponent(msg)}`;
+document.querySelectorAll(".zapear").forEach(a => { a.href = link(a.dataset.msg); a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  window.open(link(`Olá! Meu nome é ${v("nome")}. Tenho interesse no atendimento ${v("tipo").toLowerCase()}. ${v("texto")}`), "_blank", "noopener");
+});
+const botao = document.getElementById("menu"), nav = document.querySelector("nav");
+botao.onclick = () => botao.setAttribute("aria-expanded", nav.classList.toggle("aberto"));
+nav.onclick = () => { nav.classList.remove("aberto"); botao.setAttribute("aria-expanded", false); };
+</script>
+</body>
+</html>
